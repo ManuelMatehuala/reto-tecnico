@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.serverless/
+dist/
+usuarios-local.json
+.env
+*.log
